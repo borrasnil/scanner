@@ -20,7 +20,7 @@ scanner -a 127.0.0.1 > scan.txt
 ### Installation
 Clone repository and compile (make sure you have cargo installed)
 ```
-git clone https://github.com/kama93i/scanner.git && cd scanner
+git clone https://github.com/borrasnil/scanner.git && cd scanner
 cargo build --release
 ```
 
